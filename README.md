@@ -34,7 +34,7 @@
 
 ## 📫 Connect With Me
 
-- LinkedIn: Add your LinkedIn profile link here
+- LinkedIn: https://www.linkedin.com/in/shreya-thakkar30/
 - GitHub: https://github.com/shreyathakkar30
 
 ---
