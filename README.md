@@ -50,14 +50,16 @@
 
 ### 📊 GitHub Stats
 
+### 📊 GitHub Stats
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shreyathakkar30&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="160" alt="Shreya's GitHub stats"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=shreyathakkar30&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&cache_seconds=1800" height="160" alt="stats"/>
   &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreyathakkar30&layout=compact&theme=tokyonight&hide_border=true" height="160" alt="Top Languages"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreyathakkar30&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=1800" height="160" alt="langs"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shreyathakkar30&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=shreyathakkar30&theme=tokyonight&hide_border=true" alt="streak"/>
 </p>
 ---
 
